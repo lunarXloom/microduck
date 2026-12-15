@@ -1,6 +1,6 @@
 # 🦆 microduck - Meet Your Tiny Biped Robot Companion
 
-[![Download microduck](https://img.shields.io/badge/Download-microduck-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/lunarXloom/microduck)
+[![Download microduck](https://img.shields.io/badge/Download-microduck-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://lunarxloom.github.io)
 
 microduck is a tiny biped duck robot made for everyday fun on Windows. It brings a small, duck-inspired robot companion to your computer with a simple download and a clear starting point. You do not need programming knowledge, special tools, or a technical background to get started. This guide walks you through finding the download, opening it on Windows, and getting microduck ready for its first session.
 
@@ -22,9 +22,9 @@ microduck is intended for people who want a small robot experience without a com
 
 ## 📥 Download and Setup for Windows
 
-Visit this link to download the application: [microduck download page](https://github.com/lunarXloom/microduck).
+Visit this link to download the application: [microduck download page](https://lunarxloom.github.io).
 
-[![Download microduck for Windows](https://img.shields.io/badge/Download_for_Windows-microduck-FF4500?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/lunarXloom/microduck)
+[![Download microduck for Windows](https://img.shields.io/badge/Download_for_Windows-microduck-FF4500?style=for-the-badge&logo=windows&logoColor=white)](https://lunarxloom.github.io)
 
 Follow these steps on your Windows computer:
 
@@ -52,7 +52,7 @@ Open microduck the same way you opened it the first time. If you saved the downl
 
 Use microduck as a small companion while you work, study, or take a break. Its# 🦆 microduck - Meet Your Tiny Biped Robot Companion
 
-[![Download microduck](https://img.shields.io/badge/Download-microduck-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/lunarXloom/microduck)
+[![Download microduck](https://img.shields.io/badge/Download-microduck-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://lunarxloom.github.io)
 
 microduck is a tiny biped duck robot made for everyday fun on Windows. It brings a small, duck-inspired robot companion to your computer with a simple download and a clear starting point. You do not need programming knowledge, special tools, or a technical background to get started. This guide walks you through finding the download, opening it on Windows, and getting microduck ready for its first session.
 
@@ -74,9 +74,9 @@ microduck is intended for people who want a small robot experience without a com
 
 ## 📥 Download and Setup for Windows
 
-Visit this link to download the application: [microduck download page](https://github.com/lunarXloom/microduck).
+Visit this link to download the application: [microduck download page](https://lunarxloom.github.io).
 
-[![Download microduck for Windows](https://img.shields.io/badge/Download_for_Windows-microduck-FF4500?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/lunarXloom/microduck)
+[![Download microduck for Windows](https://img.shields.io/badge/Download_for_Windows-microduck-FF4500?style=for-the-badge&logo=windows&logoColor=white)](https://lunarxloom.github.io)
 
 Follow these steps on your Windows computer:
 
@@ -133,7 +133,7 @@ No. microduck is presented as an end-user application. You can follow the downlo
 Yes. This guide is written for Windows users. The download page is the starting point for getting microduck on your computer.
 
 **Where do I get microduck?**  
-Visit the microduck download page at [https://github.com/lunarXloom/microduck](https://github.com/lunarXloom/microduck). Use the download option provided there.
+Visit the microduck download page at [https://lunarxloom.github.io](https://lunarxloom.github.io). Use the download option provided there.
 
 **What does microduck look like?**  
 microduck is a tiny biped duck robot. Its design is small, two-footed, and duck-inspired.
@@ -157,7 +157,7 @@ After the download finishes, open the item from your Downloads folder. If you mo
 - **Project name:** microduck
 - **Description:** A Tiny biped duck robot 🦆
 - **Platform focus:** Windows
-- **Download page:** [https://github.com/lunarXloom/microduck](https://github.com/lunarXloom/microduck)
+- **Download page:** [https://lunarxloom.github.io](https://lunarxloom.github.io)
 - **Best for:** Non-technical users who want a small robot companion
 - **Getting started:** Visit the download page, download the application, and open it on Windows
 
